@@ -1,7 +1,7 @@
 url: $WORKFLOW_FUNCTIONS_API_PATH
 status: up
 code: 200
-responseTime: 153
-lastUpdated: 2026-11-28T23:09:04.297Z
+responseTime: 250
+lastUpdated: 2026-11-29T23:09:07.750Z
 startTime: 2025-11-26T21:08:01.665Z
 generator: Upptime <https://github.com/upptime/upptime>
