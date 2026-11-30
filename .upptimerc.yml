@@ -129,7 +129,6 @@ sites:
     slug: web-nomicore
     url: https://nomicore.unosquare.com
     tags: [web]
-    expectedStatusCodes: [401]  # App Service Easy Auth: a non-5xx is the liveness signal, there is no /health
   - name: "Web · APR Survey (satellite)"
     slug: apr-survey-satellite
     url: https://survey.unosquare.com
