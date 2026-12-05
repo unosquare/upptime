@@ -1,7 +1,7 @@
 url: $BILLING_API_PATH
 status: up
 code: 200
-responseTime: 210
-lastUpdated: 2026-12-04T23:09:25.378Z
+responseTime: 93
+lastUpdated: 2026-12-05T23:08:45.930Z
 startTime: 2025-09-11T22:39:43.293Z
 generator: Upptime <https://github.com/upptime/upptime>
