@@ -99,10 +99,6 @@ sites:
   # Unattended background hosts. Nothing here is driven by a user session,
   # which is why the schedule below must stay 24/7. A root probe proves the
   # host is up, not that its timers run — that is the App Insights report's job.
-  - name: "Worker · Workflow.Functions"
-    slug: workflow-functions
-    url: $WORKFLOW_FUNCTIONS_API_PATH
-    tags: [worker]
   - name: "Worker · Notifications.Functions"
     slug: worker-notifications-fn
     url: $NOTIFICATIONS_FN_API_PATH
@@ -166,7 +162,6 @@ secrets:
   - REPORTS_API_PATH
   - BILLING_API_PATH
   - FUNCTION_CORE_API_PATH
-  - WORKFLOW_FUNCTIONS_API_PATH
   - NOTIFICATIONS_FN_API_PATH
   - TME_FN_API_PATH
   - NOTIFICATION_TEAMS
