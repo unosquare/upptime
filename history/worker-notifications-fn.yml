@@ -1,7 +1,7 @@
 url: $NOTIFICATIONS_FN_API_PATH
 status: up
 code: 200
-responseTime: 416
-lastUpdated: 2026-12-29T23:08:30.695Z
+responseTime: 280
+lastUpdated: 2026-12-30T23:08:39.261Z
 startTime: 2026-07-30T21:19:24.253Z
 generator: Upptime <https://github.com/upptime/upptime>
